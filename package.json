@@ -8,8 +8,8 @@
     ".": "./src/index.js"
   },
   "bin": {
-    "kostsen": "./bin/kostsen.js",
-    "kostsen-mcp": "./bin/kostsen-mcp.js"
+    "kostsen": "bin/kostsen.js",
+    "kostsen-mcp": "bin/kostsen-mcp.js"
   },
   "files": [
     "bin",
@@ -18,7 +18,8 @@
   ],
   "scripts": {
     "start": "node bin/kostsen.js",
-    "test": "node --test test/"
+    "test": "node --test test/",
+    "prepublishOnly": "npm test"
   },
   "engines": {
     "node": ">=18"

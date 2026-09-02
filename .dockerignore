@@ -1,0 +1,22 @@
+# The remote MCP image is built from the repository root to copy the shared
+# engine. Never send pilot secrets, policies, or usage metadata to a Docker
+# daemon/remote builder as part of that context.
+/private/
+/pilot-data/
+/apps/remote-mcp/data/
+/.env
+/.env.*
+**/.env
+**/.env.*
+!apps/remote-mcp/.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+
+# Not needed by the production image.
+.git/
+node_modules/
+**/node_modules/
+coverage/

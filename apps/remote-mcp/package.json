@@ -1,0 +1,26 @@
+{
+  "name": "@kostsen/remote-mcp-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Invite-only hosted MCP pilot for team-specific kostsen policies",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/",
+    "create-pilot-token": "node bin/create-pilot-token.js",
+    "validate-pilot-storage": "node bin/validate-pilot-storage.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/express": "2.0.0",
+    "@modelcontextprotocol/node": "2.0.0",
+    "@modelcontextprotocol/server": "2.0.0",
+    "express": "5.2.1",
+    "zod": "4.5.4"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.0.0"
+  }
+}

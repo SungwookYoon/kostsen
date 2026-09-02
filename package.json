@@ -1,0 +1,45 @@
+{
+  "name": "kostsen",
+  "version": "0.7.0",
+  "description": "AI가 쓴 한국어 문서에서 영어 번역체 표현을 찾아 고쳐 주는 린터",
+  "type": "module",
+  "main": "./src/index.js",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "bin": {
+    "kostsen": "./bin/kostsen.js",
+    "kostsen-mcp": "./bin/kostsen-mcp.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "skills"
+  ],
+  "scripts": {
+    "start": "node bin/kostsen.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "korean",
+    "translationese",
+    "linter",
+    "번역체",
+    "번역투",
+    "한국어",
+    "글쓰기"
+  ],
+  "author": "",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SungwookYoon/kostsen.git"
+  },
+  "bugs": {
+    "url": "https://github.com/SungwookYoon/kostsen/issues"
+  },
+  "homepage": "https://github.com/SungwookYoon/kostsen#readme"
+}

@@ -1,0 +1,53 @@
+{
+  "name": "kostsen-vscode",
+  "displayName": "kostsen — 한국어 번역체 검사",
+  "description": "한국어 문서의 영어 번역체 표현을 편집기에서 실시간으로 표시하고 자동 수정합니다.",
+  "version": "0.3.0",
+  "publisher": "kostsen",
+  "license": "MIT",
+  "icon": "icon.png",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Linters"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "kostsen.fix",
+        "title": "kostsen: 번역체 자동 수정"
+      }
+    ],
+    "configuration": {
+      "title": "kostsen",
+      "properties": {
+        "kostsen.preset": {
+          "type": "string",
+          "enum": ["", "base", "webzine", "tech", "report"],
+          "default": "",
+          "description": "문서 종류 프리셋. 비워 두면 프로젝트의 .kostsenrc.json 설정을 따릅니다."
+        },
+        "kostsen.languages": {
+          "type": "array",
+          "items": { "type": "string" },
+          "default": ["markdown", "plaintext"],
+          "description": "검사할 언어 ID 목록"
+        }
+      }
+    }
+  },
+  "scripts": {
+    "build": "rm -f kostsen-local.tgz && npm pack ../.. --pack-destination . && mv kostsen-[0-9]*.tgz kostsen-local.tgz && npm install && vsce package --allow-missing-repository"
+  },
+  "dependencies": {
+    "kostsen": "file:kostsen-local.tgz"
+  },
+  "devDependencies": {
+    "@vscode/vsce": "^3.0.0"
+  }
+}

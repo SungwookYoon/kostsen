@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1e6b4f"/>
+      <stop offset="1" stop-color="#124233"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#a8e6c3"/>
+      <stop offset="1" stop-color="#e9f9ef"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 배경: 깊은 초록의 둥근 사각형 -->
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+
+  <!-- 줄기 -->
+  <path d="M38 90 C32 96 28 102 26 108" fill="none" stroke="#a8e6c3"
+        stroke-width="6" stroke-linecap="round"/>
+
+  <!-- 잎: 좌하단 꼭지에서 우상단 끝으로 -->
+  <path d="M38 90 C38 52 56 34 96 32 C94 72 76 90 38 90 Z" fill="url(#leaf)"/>
+
+  <!-- 잎맥 = 체크 표시 -->
+  <path d="M50 64 L60 76 L84 46" fill="none" stroke="#1e6b4f"
+        stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

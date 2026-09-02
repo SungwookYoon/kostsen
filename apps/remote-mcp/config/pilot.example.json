@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "organizations": [
+    {
+      "id": "example-agency",
+      "incarnationId": "22222222-2222-4222-8222-222222222222",
+      "name": "예시 콘텐츠 대행사",
+      "monthlyQuota": 500,
+      "rateLimit": {
+        "maxRequests": 30,
+        "windowSeconds": 60
+      },
+      "policy": {
+        "id": "example-agency-report",
+        "version": 1,
+        "name": "예시 대행사 보고서 정책",
+        "preset": "report",
+        "overrides": {
+          "style-consistency": "error"
+        },
+        "options": {
+          "maskQuotes": false,
+          "ignoreCodeBlocks": false,
+          "allowInlineDisables": false
+        },
+        "terms": [
+          {
+            "id": "brand-spacing",
+            "term": "우리서비스",
+            "severity": "warning",
+            "message": "상표 표기 정책: '우리 서비스'로 띄어 씁니다.",
+            "suggestion": "우리 서비스"
+          }
+        ]
+      }
+    }
+  ],
+  "tokens": [
+    {
+      "id": "invite-example-001",
+      "organizationId": "example-agency",
+      "tokenHash": "0000000000000000000000000000000000000000000000000000000000000000",
+      "enabled": true,
+      "expiresAt": "2027-01-01T00:00:00.000Z",
+      "scopes": [
+        "tools:check",
+        "tools:fix",
+        "tools:rules"
+      ]
+    }
+  ]
+}
